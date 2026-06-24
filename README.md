@@ -25,7 +25,7 @@
 
 ```bash
 # 克隆项目
-git clone https://github.com/你的用户名/gowebsocket-lite.git
+git clone https://github.com/SHANHAI13/gowebsocket-lite.git
 cd gowebsocket-lite
 
 # 下载依赖
@@ -92,14 +92,14 @@ app:
 
 ### HTTP 接口
 
-| 方法 | 路径 | 说明 |
-|------|------|------|
-| GET | `/home/index?appID=101` | 聊天页面 |
-| GET | `/user/list?appID=101` | 获取房间在线用户 |
-| GET | `/user/online?appID=101&userID=小明` | 查询用户是否在线 |
-| POST | `/user/sendMessage` | 给指定用户发消息 |
-| POST | `/user/sendMessageAll` | 给房间全员发消息 |
-| GET | `/system/state?isDebug=true` | 系统状态（连接数、goroutine数等） |
+| 方法   | 路径                                 | 说明                    |
+| ---- | ---------------------------------- | --------------------- |
+| GET  | `/home/index?appID=101`            | 聊天页面                  |
+| GET  | `/user/list?appID=101`             | 获取房间在线用户              |
+| GET  | `/user/online?appID=101&userID=小明` | 查询用户是否在线              |
+| POST | `/user/sendMessage`                | 给指定用户发消息              |
+| POST | `/user/sendMessageAll`             | 给房间全员发消息              |
+| GET  | `/system/state?isDebug=true`       | 系统状态（连接数、goroutine数等） |
 
 ### 发送消息请求示例
 
@@ -142,11 +142,11 @@ ws://127.0.0.1:8089/acc
 
 ### 支持的命令
 
-| cmd | 说明 | data |
-|-----|------|------|
-| `login` | 用户登录 | `{"userID":"昵称","appID":101}` |
-| `heartbeat` | 心跳保活 | `{}` |
-| `ping` | 连通性测试 | 无 |
+| cmd         | 说明    | data                          |
+| ----------- | ----- | ----------------------------- |
+| `login`     | 用户登录  | `{"userID":"昵称","appID":101}` |
+| `heartbeat` | 心跳保活  | `{}`                          |
+| `ping`      | 连通性测试 | 无                             |
 
 ### 服务端推送格式
 
@@ -196,14 +196,14 @@ ws://127.0.0.1:8089/acc
 
 ## 🆚 与原项目对比
 
-| 方面 | 原项目 (v2) | 精简版 |
-|------|-----------|--------|
-| 部署模式 | 分布式（多机） | 单机 |
-| Redis | ✅ 用户状态 + 服务发现 | ❌ 内存 map |
-| gRPC | ✅ 节点间通讯 | ❌ |
-| 定时任务 | ✅ task 包 | ❌ |
-| 文件数 (.go) | 32 个 | 19 个 |
-| 直接依赖 | 7 | 3 |
+| 方面        | 原项目 (v2)      | 精简版      |
+| --------- | ------------- | -------- |
+| 部署模式      | 分布式（多机）       | 单机       |
+| Redis     | ✅ 用户状态 + 服务发现 | ❌ 内存 map |
+| gRPC      | ✅ 节点间通讯       | ❌        |
+| 定时任务      | ✅ task 包      | ❌        |
+| 文件数 (.go) | 32 个          | 19 个     |
+| 直接依赖      | 7             | 3        |
 
 ## 📝 License
 

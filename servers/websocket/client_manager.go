@@ -225,8 +225,6 @@ func (manager *ClientManager) EventUnregister(client *Client) {
 		manager.sendAppIDAll([]byte(data), client.AppID, client)
 	}
 
-	// 关闭 chan
-	// close(client.Send)
 	fmt.Println("EventUnregister 用户断开连接", client.Addr, client.AppID, client.UserID)
 }
 

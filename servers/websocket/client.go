@@ -61,7 +61,7 @@ func (c *Client) GetKey() (key string) {
 func (c *Client) read() {
 	defer func() {
 		if r := recover(); r != nil {
-			fmt.Println("write stop", string(debug.Stack()), r)
+			fmt.Println("read stop", string(debug.Stack()), r)
 		}
 	}()
 	defer func() {
