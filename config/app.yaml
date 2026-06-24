@@ -1,0 +1,7 @@
+# TODO: 修改端口为你需要的
+app:
+  logFile: log/gin.log
+  httpPort: 8080      # HTTP 服务端口
+  webSocketPort: 8089 # WebSocket 端口
+  httpUrl: 127.0.0.1:8080
+  webSocketUrl: 127.0.0.1:8089
